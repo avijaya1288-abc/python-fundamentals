@@ -1,2 +1,2 @@
 # python-fundamentals
-pyhton fundumental tasks completed
+sept_2026 tasks and projects
